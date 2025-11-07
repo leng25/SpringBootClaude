@@ -1,0 +1,19 @@
+### Get Hello (default name)
+GET http://localhost:8080/api/hello
+
+###
+
+### Get Hello with custom name
+GET http://localhost:8080/api/hello?name=Claude
+
+###
+
+### Get Hello with your name
+GET http://localhost:8080/api/hello?name=John
+
+###
+
+### Get application status
+GET http://localhost:8080/api/status
+
+###
